@@ -2,7 +2,11 @@ package com.protectempowerher.backend;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
 
+@EnableMethodSecurity
+@Configuration
+public class SecurityConfig { ... }
 @SpringBootApplication
 public class BackendApplication {
 
